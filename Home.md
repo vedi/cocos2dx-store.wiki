@@ -9,7 +9,7 @@ Brief instructions on how to get started with using *cocos2dx-store* can be foun
 * [CCIStoreAssets](https://github.com/soomla/cocos2dx-store/wiki/CCIStoreAssets)
 * [Economy Model Objects](https://github.com/soomla/cocos2dx-store/wiki/Economy-Model-Objects)
 * [Storage & Meta-Data](https://github.com/soomla/cocos2dx-store#storage--meta-data)
-* [Handling Store Operations](https://github.com/soomla/android-store/wiki/Handling-Store-Operations)
+* [Handling Store Operations](https://github.com/soomla/cocos2dx-store/wiki/Handling-Store-Operations)
 
 # Storefronts
 
