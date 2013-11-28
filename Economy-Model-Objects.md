@@ -12,7 +12,7 @@ Among other features, all `CCVirtualItem`s (Goods, Packs, Currencies, etc.) have
 
 **itemId** - Every `CCVirtualItem` has an itemId. This is a unique string that we use to identify between the different `CCVirtualItem`s. Don't be confused, this has nothing to do with Google's productId. We'll get to that when we talk about `CCMarketItem`.
 
-### _[PurchasableVirtualItem](https://github.com/soomla/cocos2dx-store/blob/master/Soomla/domain/CCPurchasableVirtualItem.h)_
+### _[CCPurchasableVirtualItem](https://github.com/soomla/cocos2dx-store/blob/master/Soomla/domain/CCPurchasableVirtualItem.h)_
 
 Not all `CCVirtualItem`s you can actually purchase. For example, a `CCVirtualCurrency` is not purchasable but a `CCVirtualCurrencyPack` is. `CCPurchasableVirtualItems` has the function `buy` that makes the actual purchase using the provided `CCPurchaseType`.
 
