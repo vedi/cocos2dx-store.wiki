@@ -74,7 +74,7 @@ Also make sure you have these 3 Frameworks linked to your XCode project:
 ### Integration with your Cocos2d-x project
 Now that you've set up the native frameworks, it's time to begin working with *cocos2dx-store*.
 
-1. To start things off, create your own implementation of `CCIStoreAssets`. This is the class that defines your store's assets. More information on implementing `CCIStoreAssets` can be found [here](about:blank).
+1. To start things off, create your own implementation of `CCIStoreAssets`. This is the class that defines your store's assets. More information on implementing `CCIStoreAssets` can be found [here](https://github.com/soomla/cocos2dx-store/wiki/CCIStoreAssets).
 
 1. Now, initialize `CCStoreController` when your application starts up. This is done by passing over an instance of your assets class to `CCStoreController`, and a `CCDictionary` containing various parameters:
 
