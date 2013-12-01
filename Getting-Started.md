@@ -26,6 +26,27 @@ In your `Android.mk` file, make sure to declare you are using *cocos2dx-store* a
     LOCAL_WHOLE_STATIC_LIBRARIES += cocos2dx_store_static
     $(call import-module, extensions/cocos2dx-store/android/jni)
 
+Your `AndroidManifest.xml` also needs to be updated. In-app billing requires you to add the following permissions to your application:
+
+```xml
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="com.android.vending.BILLING" />
+```
+
+Also add this service and receiver to your inside your `<application>` tag:
+
+```xml
+<service android:name="com.soomla.billing.BillingService"/>
+
+<receiver android:name="com.soomla.billing.BillingReceiver">
+    <intent-filter>
+        <action android:name="com.android.vending.billing.IN_APP_NOTIFY" />
+        <action android:name="com.android.vending.billing.RESPONSE_CODE" />
+        <action android:name="com.android.vending.billing.PURCHASE_STATE_CHANGED" />
+    </intent-filter>
+</receiver>
+```
+
 Finally, in your main Cocos2dxActivity (The one your Cocos2d-x application runs in), call the following in the onCreateView method:
 
 ```java
