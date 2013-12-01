@@ -95,7 +95,7 @@ Now that you've set up the native frameworks, it's time to begin working with *c
     * `Custom Secret`: a secondary encryption key, this also can't be changed.
     * `Android Public Key`: the public key you received from the Google Play Developer Console.
 
-1. Whenever you open or close the store scene, you need to notify `CCStoreController` that the store is opening or closing. This done using the `storeOpening()` and `storeClosing()` methods:
+1. Whenever you open or close the store scene, you need to notify `CCStoreController` that the store is opening or closing. This is done by using the `storeOpening()` and `storeClosing()` methods:
 ```cpp
 /* Before showing the store scene */
 soomla::CCStoreController::sharedStoreController()->storeOpening();
@@ -103,5 +103,5 @@ CCDirector::sharedDirector()->replaceScene(storeScene);
 
 /* Before hiding the store scene */
 soomla::CCStoreController::sharedStoreController()->storeClosing();
-CCDirector::sharedDirector()->replaceScene(storeScene);
+CCDirector::sharedDirector()->replaceScene(noStoreScene);
 ```
