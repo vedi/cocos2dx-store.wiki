@@ -33,7 +33,7 @@ Your `AndroidManifest.xml` also needs to be updated. In-app billing requires you
 <uses-permission android:name="com.android.vending.BILLING" />
 ```
 
-Also add this service and receiver to your inside your `<application>` tag:
+Also add this service and receiver to manifest your inside your `<application>` tag:
 
 ```xml
 <service android:name="com.soomla.billing.BillingService"/>
@@ -47,7 +47,7 @@ Also add this service and receiver to your inside your `<application>` tag:
 </receiver>
 ```
 
-Finally, in your main Cocos2dxActivity (The one your Cocos2d-x application runs in), call the following in the onCreateView method:
+Finally, in your main `Cocos2dxActivity` (The one your Cocos2d-x application runs in), call the following in the `onCreateView` method:
 
 ```java
 Cocos2dxGLSurfaceView glSurfaceView = new Cocos2dxGLSurfaceView(this);
