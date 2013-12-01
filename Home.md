@@ -11,9 +11,9 @@ Brief instructions on how to get started with using *cocos2dx-store* can be foun
 * [Storage & Meta-Data](https://github.com/soomla/cocos2dx-store#storage--meta-data)
 * [Handling Store Operations](https://github.com/soomla/cocos2dx-store/wiki/Handling-Store-Operations)
 
-# Storefronts
+# SOOMLA Storefronts
 
-Storefronts are a separate project, they are rich and powerful HTML5 and Javascript-based stores generated and updated in real time. They are edited in our Dashboard and pushed to devices automatically.
+Many people ask us what's the difference between 'The SOOMLA Project' and our dashboard. The main difference is that our dashboard allows you to create and manage a storefront in your game. Storefronts are rich and powerful HTML5 and Javascript-based stores generated and updated in real time. They are edited in our Dashboard and pushed to devices automatically.
 
 Read more about Storefronts [here](http://dashboard.soom.la).
 
