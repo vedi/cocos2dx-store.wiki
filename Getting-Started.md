@@ -48,8 +48,6 @@ Finally, in your main `Cocos2dxActivity` (The one your Cocos2d-x application run
 Cocos2dxGLSurfaceView glSurfaceView = new Cocos2dxGLSurfaceView(this);
 StoreControllerBridge.setGLView(glSurfaceView);
     
-StoreControllerBridge.setActivity(this);
-    
 SoomlaApp.setExternalContext(getApplicationContext());
 ```
 
