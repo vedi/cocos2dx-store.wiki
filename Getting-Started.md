@@ -103,5 +103,5 @@ CCDirector::sharedDirector()->replaceScene(storeScene);
 
 /* Before hiding the store scene */
 soomla::CCStoreController::sharedStoreController()->storeClosing();
-CCDirector::sharedDirector()->replaceScene(noStoreScene);
+CCDirector::sharedDirector()->replaceScene(gameScene);
 ```
