@@ -33,19 +33,14 @@ Your `AndroidManifest.xml` also needs to be updated. In-app billing requires you
 <uses-permission android:name="com.android.vending.BILLING" />
 ```
 
-Also add this service and receiver to manifest your inside your `<application>` tag:
+Android In-App Billing version 3 requires you to conduct all of your purchases in a single Activity. We didn't like this idea so, as a workaround, we open a blank, translucent activity to conduct each purchase. Add this activity to your manifest:
 
 ```xml
-<service android:name="com.soomla.billing.BillingService"/>
-
-<receiver android:name="com.soomla.billing.BillingReceiver">
-    <intent-filter>
-        <action android:name="com.android.vending.billing.IN_APP_NOTIFY" />
-        <action android:name="com.android.vending.billing.RESPONSE_CODE" />
-        <action android:name="com.android.vending.billing.PURCHASE_STATE_CHANGED" />
-    </intent-filter>
-</receiver>
+<activity android:name="com.soomla.store.StoreController$IabActivity"
+          android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
 ```
+
+> **Note**: Leave the management of this activity to *cocos2dx-store*, do not in any way attempt to open it on your own.
 
 Finally, in your main `Cocos2dxActivity` (The one your Cocos2d-x application runs in), call the following in the `onCreateView` method:
 
@@ -105,3 +100,7 @@ CCDirector::sharedDirector()->replaceScene(storeScene);
 soomla::CCStoreController::sharedStoreController()->storeClosing();
 CCDirector::sharedDirector()->replaceScene(gameScene);
 ```
+
+--------------------------
+<br/>
+**You are now ready to use *cocos2dx-store* in your project. Enjoy!**
