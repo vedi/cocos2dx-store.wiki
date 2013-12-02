@@ -65,7 +65,11 @@ Also make sure you have these 3 Frameworks linked to your XCode project:
 * libsqlite3.0.dylib
 
 ### Integration with your Cocos2d-x project
-Now that you've set up the native frameworks, it's time to begin working with *cocos2dx-store*.
+Now that you've set up the native frameworks, it's time to begin working with *cocos2dx-store*. When using any of the *cocos2dx-store* functions, make sure to include the `Soomla.h` header:
+    ```cpp
+    #include "Soomla.h"
+    ```
+> You can also include individual classes if you like, but this is not recommended. *cocos2dx-store* keeps all of its classes in its own namespace, `soomla`, so don't worry about namespace pollution.
 
 1. To start things off, create your own implementation of `CCIStoreAssets`. This is the class that defines your store's assets. More information on implementing `CCIStoreAssets` can be found [here](https://github.com/soomla/cocos2dx-store/wiki/CCIStoreAssets).
 
